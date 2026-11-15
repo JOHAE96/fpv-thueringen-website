@@ -200,6 +200,39 @@ Server unter der richtigen Domain laufen. Einrichtung in der Coolify-Oberfläche
 Über die GitHub-App deployt Coolify danach bei jedem Push auf `main` selbst, unabhängig vom
 GitHub-Actions-Workflow.
 
+#### Nebendomains auf die Hauptdomain umleiten
+
+Hauptdomain ist `fpv-thueringen.de`. `www.fpv-thueringen.de`, `fpv-thüringen.de`
+(`xn--fpv-thringen-ilb.de`) und `www.fpv-thüringen.de` leiten per 301 dorthin um — Pfad und
+Query bleiben erhalten. Das passiert in Traefik (nicht im Repo, `_redirects` versteht nginx
+nicht):
+
+1. In der Resource unter *Domains* alle vier Domains eintragen (kommagetrennt, Hauptdomain
+   zuerst), damit Coolify für alle ein Zertifikat holt. *Direction* auf **Allow www & non-www**
+   stellen — Coolifys eigene www-Umleitung ist nur ein 307.
+2. Unter *Container Labels* *Readonly labels* abhaken und anhängen:
+
+   ```
+   traefik.http.middlewares.to-main-domain.redirectregex.regex=^https?://(?:www\.fpv-thueringen\.de|(?:www\.)?xn--fpv-thringen-ilb\.de)(.*)
+   traefik.http.middlewares.to-main-domain.redirectregex.replacement=https://fpv-thueringen.de${1}
+   traefik.http.middlewares.to-main-domain.redirectregex.permanent=true
+   ```
+
+3. Coolify legt pro Domain einen Router an (`http-N-<uuid>` / `https-N-<uuid>`, N = Position
+   im Domains-Feld). Bei allen Routern der Nebendomains (N = 1–3, nicht 0) `to-main-domain`
+   **vorne** in die `middlewares=`-Zeile setzen und Coolifys `…-to-non-www`-Middleware
+   (307) entfernen, z. B.:
+
+   ```
+   traefik.http.routers.http-1-<uuid>.middlewares=to-main-domain,redirect-to-https
+   traefik.http.routers.https-1-<uuid>.middlewares=to-main-domain,gzip-sse
+   ```
+
+   Speichern, neu deployen.
+
+Prüfen: `curl -sI https://xn--fpv-thringen-ilb.de/verein/` muss `301` mit
+`location: https://fpv-thueringen.de/verein/` liefern.
+
 Soll GitHub Pages abgeschaltet werden, sobald die Domain läuft: in
 [.github/workflows/build.yml](.github/workflows/build.yml) den Job `deploy` und den Schritt
 *Als Pages-Artifact ablegen* entfernen (Typecheck und Build bleiben als CI), die Standardwerte in
