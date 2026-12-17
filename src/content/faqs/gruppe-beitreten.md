@@ -1,7 +1,7 @@
 ---
-question: "Wie kann ich der Gruppe beitreten?"
+question: "Wie kann ich dem Discord Server beitreten?"
 order: 5
-category: "WhatsApp-Gruppe"
+category: "Discord Server"
 ---
 
 Einfach den Einladungslink auf der [Community-Seite](/community/) anklicken. Falls der Link mal
