@@ -1,7 +1,7 @@
 ---
-question: "Wer kann der FPV-Thüringen-WhatsApp-Gruppe beitreten?"
+question: "Wer kann dem FPV-Thüringen-Discord-Server beitreten?"
 order: 4
-category: "WhatsApp-Gruppe"
+category: "Discord Server"
 ---
 
 Jeder, der in Thüringen (oder Umgebung) FPV fliegt oder damit anfangen will. Egal ob Anfänger,
