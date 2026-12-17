@@ -1,7 +1,7 @@
 ---
-question: "Gibt es Gruppenregeln?"
+question: "Gibt es Serverregeln?"
 order: 7
-category: "WhatsApp-Gruppe"
+category: "Discord Server"
 ---
 
 Ja, ein paar einfache:
