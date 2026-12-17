@@ -4,5 +4,5 @@ order: 8
 category: "Treffen"
 ---
 
-Klar! Oft spontan übers Handy ausgemacht. Manchmal planen wir auch größere Treffen — das wird dann
-in der Gruppe angekündigt.
+Klar! Manchmal spontan über Handy ausgemacht. Oft planen wir aber auch größere Treffen — diese werden dann
+auf dem Discord Server angekündigt.
