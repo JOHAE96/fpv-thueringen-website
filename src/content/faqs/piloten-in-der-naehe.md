@@ -4,6 +4,6 @@ order: 12
 category: "Treffen"
 ---
 
-Einfach in der Gruppe deinen Standort grob angeben (z. B. „Erfurt" oder „Nähe Saalfeld") und
+Einfach Auf dem Discord Server deinen Standort grob angeben (z. B. „Erfurt" oder „Nähe Saalfeld") und
 fragen, wer in der Gegend fliegt. Meist melden sich schnell Leute, die in deiner Nähe unterwegs
 sind.
