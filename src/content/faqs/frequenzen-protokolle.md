@@ -4,8 +4,8 @@ order: 10
 category: "Technik"
 ---
 
-Für Steuerung: Hauptsächlich ELRS und Crossfire — das sind die gängigen Long-Range- und
-zuverlässigen Control-Links.
+Für Steuerung: Hauptsächlich ExpressLRS — das ist der gängigste Long-Range- und
+zuverlässige Control-Link.
 
-Für Video: Die meisten fliegen noch 5,8 GHz Analog, aber auch DJI Digital und Walksnail sind
+Für Video: Die meisten fliegen noch 5,8 GHz Analog, aber auch DJI Digital, HD Zero und Walksnail sind
 vertreten.
