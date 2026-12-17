@@ -4,5 +4,5 @@ order: 11
 category: "Treffen"
 ---
 
-Meist ganz spontan in der WhatsApp-Gruppe. Wer Zeit hat, wirft einfach 'ne Nachricht in den Chat
-mit Uhrzeit und grober Location — und wer Bock hat, kommt vorbei.
+Für das gemeinsame Fliegen im Simulator haben wir einen eigenen Channel auf dem Server. Dort ist abends fast immer jemand zu finden.
+Sessions draußen in der Natur können von Mitgliedern auf dem Discord Server als Event mit Uhrzeit und grober Location erstellt und angekündigt werden. Wer Zeit und Bock hat, kann dann einfach auf "Zusage" klicken und vorbei kommen.
