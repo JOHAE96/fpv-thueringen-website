@@ -1,7 +1,7 @@
 ---
-question: "Kostet die Mitgliedschaft in der Gruppe etwas?"
+question: "Kostet die Mitgliedschaft auf dem Discord Server etwas?"
 order: 6
-category: "WhatsApp-Gruppe"
+category: "Discord Server"
 ---
 
-Nein. Die Gruppe ist komplett kostenlos — wir wollen einfach nur Gleichgesinnte vernetzen.
+Nein. Die Servermitgliedschaft ist komplett kostenlos — wir wollen einfach nur Gleichgesinnte vernetzen.
